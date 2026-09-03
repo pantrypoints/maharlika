@@ -227,30 +227,34 @@ tawkTo = "6306798e37898912e964f594/default"
     url = "/culture/"
     weight = 2
   [[menu.main]]
+    name = "Economics"
+    url = "/economics/"
+    weight = 3
+  [[menu.main]]
     name = "Governance"
     url = "/governance/"
-    weight = 3
+    weight = 4
   [[menu.main]]
     name = "History"
     url = "/history/"
-    weight = 4
+    weight = 5
   [[menu.main]]
     name = "Infrastructure"
     url = "/infrastructure/"
-    weight = 5
+    weight = 6
   [[menu.main]]
     name = "Laws"
     url = "/laws/"
-    weight = 6
+    weight = 7
   [[menu.main]]
     name = "Metaphysics"
     url = "/metaphysics/"
-    weight = 7
+    weight = 8
   [[menu.main]]
     name = "Politicians"
     url = "/politicians/"
-    weight = 8
+    weight = 10
   [[menu.main]]
     name = "Writers"
     url = "/writers/"
-    weight = 9
+    weight = 13
