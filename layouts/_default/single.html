@@ -41,8 +41,36 @@
         {{ .ReadingTime }} min read
       </span>
     </div>
+    
+    {{/* YouTube video — rendered directly under the date/metadata span */}}
+    {{ with .Params.youtube }}
+    <div class="mt-8 max-w-2xl mx-auto">
+      <div class="relative w-full rounded-2xl overflow-hidden shadow-2xl border border-gold-500/20" style="padding-bottom: 56.25%;">
+        <iframe
+          class="absolute inset-0 w-full h-full"
+          src="https://www.youtube-nocookie.com/embed/{{ . }}?rel=0"
+          title="{{ $.Title }}"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen>
+        </iframe>
+      </div>
+    </div>
+    {{ end }}    
   </div>
 </div>
+
+
+
+
+
+
+
+
+
+
+
 
 <!-- Article Body -->
 <div class="max-w-7xl mx-auto px-4 py-12">
