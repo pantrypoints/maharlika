@@ -6,8 +6,9 @@ linkTitle: American Colonization
 image: /photos/people/pershing.jpg
 # heading: "Could it be stopped?"
 author: Juan
-
+tags: ['USA', 'colonialism']
 ---
+
 
 
 <!-- The British built the railroad. 

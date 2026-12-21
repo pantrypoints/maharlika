@@ -6,6 +6,7 @@ description: ""
 image: "/photos/flood.jpg"
 author: Juan
 icon: Juan
+tags: ['Inflation']
 ---
 
 

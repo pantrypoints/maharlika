@@ -5,8 +5,10 @@ description: "A Maharlikan Academy is an institution for the education and train
 date: 2022-04-19
 image: "/photos/social/grad.jpg"
 author: Juan
-# icon: /icon/sun.png
+icon: Sun
+tags: ['Maharlikan Academy']
 ---
+
 
 
 A Maharlikan Academy is an institution for the education and training of the leaders of Maharlika

@@ -5,8 +5,9 @@ date: 2021-09-02
 description: "Services, Tourism, Agriculture, Fisheries, Mining are the natural industries of Maharlika and the Philippines"
 image: "/photos/econ/callcenter.jpg"
 author: Juan
-
+tags: ['Industrialization']
 ---
+
 
 
 From a survey of Maharlikan industry before Legazpi came, we can list the industries that are natural to the country.

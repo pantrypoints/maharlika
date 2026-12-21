@@ -4,7 +4,7 @@ date: 2021-09-02
 description: "Were there really golden years during the Marcos Era? Could it have been continued after 1986?"
 image: "/photos/marcos2.jpg"
 author: Juan
-
+tags: ['Marcos, Ferdinand']
 ---
 
 

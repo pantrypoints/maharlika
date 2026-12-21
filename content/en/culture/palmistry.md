@@ -4,6 +4,7 @@ description: ""
 image: /photos/meta/palms.jpg 
 author: Juan
 date: 2025-12-16
+tags: ['palmistry']
 ---
 
 

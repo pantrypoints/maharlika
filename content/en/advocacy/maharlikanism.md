@@ -5,8 +5,9 @@ description: "Maharlikanism is our advocacy to change the economic and political
 date: 2021-07-07
 image: /photos/meta/anito.jpg
 author: Juan
-
+tags: ['Maharlikanism']
 ---
+
 
 
 Maharlikanism is a set of solutions to overhaul, either gradually or totally, Philippines into Maharlika. 

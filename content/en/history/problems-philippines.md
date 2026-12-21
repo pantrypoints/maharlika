@@ -4,9 +4,10 @@ description: "The Philippines had a lot more problems than Maharlika because of 
 date: 2021-09-02
 image: https://sorasystem.sirv.com/photos/mh/poorkidsrural800.jpg
 author: Juan
-
+tags: ['poverty']
 linkTitle: Problems in the Philippines
 ---
+
 
 
 The entry of the Arabs, Spanish, and Americans into the Maharlika confederation solved some of their problems but also created new ones:

@@ -6,6 +6,7 @@ weight: 6
 image: "/graphics/bayanihan.jpg"
 description : "We fix the faulty Ambisyon 2040 through a 5-phase plan called Maharlika 2050"
 author: Juan
+tags: ['Maharlika 2050']
 aliases:
   /social/cycles/philippines
 ---

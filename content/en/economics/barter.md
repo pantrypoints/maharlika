@@ -6,6 +6,7 @@ description: "Maharlikans transacted with foreigners using barter"
 image: "/photos/econ/barter.jpg"
 author: Juan
 icon: Juan
+tags: ['barter']
 ---
 
 

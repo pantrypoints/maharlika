@@ -4,7 +4,8 @@ description: "No. He instead is the first hero of the Philippines"
 date: 2020-07-10
 image: "/photos/medieval/lapu.jpg"
 author: Juan
-icon: /icon/sun.png
+icon: Sun
+tags: ['Lapu-Lapu']
 aliases:
   /articles/was-lapu-lapu-tausug/
   /articles/history/was-lapu-lapu-tausug/

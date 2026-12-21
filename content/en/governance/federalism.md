@@ -5,7 +5,8 @@ description: "An alternative to a confederation is a federation which has a cent
 date: 2022-04-19
 image: "/photos/medieval/lapu.jpg"
 author: Juan
-icon: /icon/sun.png
+icon: Sun
+tags: ['Federalism']
 ---
 
 

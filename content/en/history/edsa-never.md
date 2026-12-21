@@ -4,7 +4,7 @@ description: "If EDSA never happened, then The Marcos vs Aquino rivalry would be
 date: 2021-10-01
 image: "/photos/coryv.jpg"
 author: Juan
- 
+tags: ['EDSA']
 aliases:
   /articles/history/edsa-never/
 ---

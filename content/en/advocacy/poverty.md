@@ -5,6 +5,7 @@ heading: Replacing Catholic Dogma
 date: 2025-12-03
 image: /photos/econ/poverty.jpg
 author: Juan
+tags: ['poverty']
 ---
 
 

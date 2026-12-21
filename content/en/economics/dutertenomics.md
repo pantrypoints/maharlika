@@ -7,7 +7,7 @@ date: 2021-09-30
 description: "Dutertenomics is the Philippine implementation of Keynesianism"
 image: https://sorasystem.sirv.com/photos/duterte.jpg
 author: Juan
-
+tags: ['Duterte, Rodrigo']
 ---
 
 

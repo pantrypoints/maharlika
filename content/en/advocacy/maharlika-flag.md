@@ -7,7 +7,8 @@ date: 2021-07-07
 # date: 2022-04-19
 image: "/graphics/flag.jpg"
 author: Juan
-icon: /icon/sun.png
+icon: Sun
+tags: ['flag']
 ---
 
 
