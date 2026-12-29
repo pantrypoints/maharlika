@@ -119,11 +119,25 @@ The purchase price is paid in silver and reals, for the Sangleys do not want gol
 
 However, the larger dealers and those who have most money usually do their trading after that time, at lower rates, and keep the merchandise until the following year. Certain Sangleys remain in Manila with a portion of their merchandise for the same purpose, when they have not had a good sale for it, in order to go on selling it more leisurely.
 
-The Sangleys are very skilful and intelligent traders, and of great coolness and moderation, in order to carry on their business better. They are ready to trust and accommodate freely whoever they know treats them fairly, and does not fail in his payments to them when these are due. On the other hand, as they are a people without religion or conscience, and so greedy, they commit innumerable frauds and deceits in their merchandise. The purchaser must watch them very closely, and know them, in order not to be cheated by them. The purchasers, however, acquit themselves by their poor payments and the debts that they incur; and both sides generally keep the judges and Audiencia quite busy.
+The Sangleys are very skilful and intelligent traders, and of great coolness and moderation, in order to carry on their business better.
 
-Some Japanese and Portuguese merchantmen also come every year from the port of Nangasaque in Japon, at the end of October with the north winds, and at the end of March. They enter and anchor at Manila in the same way. The bulk of their cargo is excellent wheat-flour for the provisioning of Manila, and highly prized salt meats. 
+They are ready to trust and accommodate freely whoever they know treats them fairly, and does not fail in his payments to them when these are due.
 
-They also bring some fine woven silk goods of mixed colors; beautiful and finely-decorated screens done in oil and gilt; all kinds of cutlery; many suits of armor, spears, catans, and other weapons, all finely wrought; writing-cases, boxes and small cases of wood, japanned and curiously marked; other pretty gewgaws; excellent fresh pears; barrels and casks of good salt tunny; cages of sweet-voiced larks, called fimbaros; and other trifles. In this trading, some purchases are also made, without royal duties being collected from those vessels. The bulk of the merchandise is used in the country, but some goods are exported to Nueva España.
+On the other hand, they are a people without religion or conscience, and so greedy, they commit innumerable frauds and deceits in their merchandise.
+
+The purchaser must watch them very closely, and know them, in order not to be cheated by them.
+
+The purchasers, however, acquit themselves by their poor payments and the debts that they incur.
+
+Both sides generally keep the judges and Audiencia quite busy.
+
+Some Japanese and Portuguese merchantmen also come every year from the port of Nagasaki in Japon, at the end of October with the north winds, and at the end of March.
+
+They enter and anchor at Manila in the same way. The bulk of their cargo is excellent wheat-flour for the provisioning of Manila, and highly prized salt meats. 
+
+They also bring some fine woven silk goods of mixed colors; beautiful and finely-decorated screens done in oil and gilt; all kinds of cutlery; many suits of armor, spears, catans, and other weapons, all finely wrought; writing-cases, boxes and small cases of wood, japanned and curiously marked; other pretty gewgaws; excellent fresh pears; barrels and casks of good salt tunny; cages of sweet-voiced larks, called fimbaros; and other trifles. In this trading, some purchases are also made, without royal duties being collected from those vessels. 
+
+The bulk of the merchandise is used in the country, but some goods are exported to Nueva España.
 
 The price is generally paid in reals, although they are not so greedy for them as the Chinese, for there is silver in Japon. They generally bring a quantity of it as merchandise in plates, and it is sold at moderate rates.
 
@@ -133,7 +147,11 @@ Some Portuguese vessels sail to Manila annually during the monsoon of the vendav
 
 They take merchandise consisting of spices—cloves, cinnamon, and pepper; slaves, both blacks and Cafres; cotton cloth of all sorts, fine muslins [caniquies], linens, gauzes, rambuties, and other delicate and precious cloths; amber, and ivory; cloths edged with pita, [411] for use as bed-covers; hangings, and rich counterpanes from Vengala [Bengal], Cochin, and other countries; many gilt articles and curiosities; jewels of diamonds, rubies, sapphires, topazes, balas-rubies, and other precious stones, both set and loose; many trinkets and ornaments from India; wine, raisins, and almonds; delicious preserves, and other fruits brought from Portugal and prepared in Goa; carpets and tapestries from Persia and Turquia, made of fine silks and wools; beds, writing-cases, parlor-chairs, and other finely-gilded furniture, made in Macao; needle-work in colors and in white, of chain-lace and royal point lace, and other fancy-work of great beauty and perfection.
 
-Purchases of all the above are made in Manila, and paid in reals and gold. The vessels return in January with the brisas, which is their favorable monsoon. They carry to Maluco provisions of rice and wine, crockery-ware, and other wares needed there; while to Malaca they take only the gold or money, besides a few special trinkets and curiosities from España, and emeralds. The royal duties are not collected from these vessels.
+Purchases of all the above are made in Manila, and paid in reals and gold.
+
+The vessels return in January with the brisas, which is their favorable monsoon.
+
+They carry to Maluco provisions of rice and wine, crockery-ware, and other wares needed there; while to Malaca they take only the gold or money, besides a few special trinkets and curiosities from España, and emeralds. The royal duties are not collected from these vessels.
 
 A few smaller vessels also sail from Borneo, during the vendavals. They belong to the natives of that island, and return during the first part of the brisas. They enter the river of Manila and sell their cargoes in their vessels.
 
@@ -166,4 +184,3 @@ They do not engage in many other industries that they could turn to with great p
 That trade has been very hurtful and prejudicial in this respect, as well as for the occupations and farm industries in which the natives used to engage. Now the latter are abandoning and forgetting those labors. 
 
 Besides, there is the great harm and loss resulting from the immense amount of silver that passes annually by this way [of the trade], into the possession of infidels, which can never, by any way, return into the possession of the Spaniards.
-

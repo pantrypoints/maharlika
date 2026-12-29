@@ -97,6 +97,8 @@ From the [shells of the] latter the natives manufacture beautiful articles. Ther
 
 Their shells are utilized by the natives, and sold as an article of commerce to the Chinese and Portuguese, and other nations who go after them and esteem them highly, because of the beautiful things made from them.
 
-On the coasts of any of these islands are found many small white snail shells, called siguei. The natives gather them and sell them by measure to the Siamese, Cambodians, Pantanes, and other peoples of the mainland. It serves there as money, and those nations trade with it, as they do with cacao-beans in Nueva España. [286]
+On the coasts of any of these islands are found many small white snail shells, called siguei. 
+
+The natives gather them and sell them by measure to the Siamese, Cambodians, Pantanes, and other peoples of the mainland. It serves there as money, and those nations trade with it, as they do with cacao-beans in Nueva España. [286]
 
 Carabao horns are used as merchandise in trading with China; and deerskins and dye-wood with Japon. The natives make use of everything in trading with those nations and derive much profit therefrom.
